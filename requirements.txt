@@ -1,0 +1,8 @@
+numpy==2.5.5
+deepface==0.0.106
+mtcnn==1.0.0
+opencv-python-headless==5.0.0.93
+pytest==9.2.0
+streamlit==1.69.0
+tensorflow==2.22.1
+tf_keras==2.22.0
